@@ -1,0 +1,129 @@
+{
+	"slug": "slack",
+	"name": "Slack",
+	"input": "Slack",
+	"url": null,
+	"guide": {
+		"app": {
+			"name": "Slack",
+			"developerPortal": "https://docs.slack.dev/"
+		},
+		"verdict": {
+			"difficulty": "easy",
+			"summary": "Create a Slack app using the Slack CLI or app manifest and install it directly to your workspace for testing.",
+			"setupTime": "Not stated in docs",
+			"reviewWait": "Not stated in docs",
+			"blockers": [
+				{
+					"text": "Unapproved scope errors can occur if attempting to install a published app for which requested scopes aren't approved.",
+					"evidence": "docs",
+					"sourceIds": [1, 3]
+				}
+			]
+		},
+		"review": {
+			"required": "unknown",
+			"trigger": "Not stated in docs",
+			"requirements": []
+		},
+		"steps": [
+			{
+				"title": "Scaffold and create the app",
+				"detail": "Create the app using the Slack CLI with commands like slack create or slack create agent, or via an App Manifest in JSON or YAML format.",
+				"actor": "agent",
+				"evidence": "docs",
+				"sourceIds": [1, 2]
+			},
+			{
+				"title": "Configure Redirect URIs",
+				"detail": "Set up a Redirect URL configured under App Management that uses HTTPS, contains no anchors, and matches or is a subdirectory of your configured URL.",
+				"actor": "you",
+				"evidence": "docs",
+				"sourceIds": [1]
+			},
+			{
+				"title": "Configure Scopes",
+				"detail": "Configure bot scopes or user scopes during app setup and request them via the OAuth flow.",
+				"actor": "you",
+				"evidence": "docs",
+				"sourceIds": [1, 3]
+			},
+			{
+				"title": "Retrieve Client ID and Secret",
+				"detail": "Find your Client ID and Client Secret in the App Management page under OAuth & Permissions configuration.",
+				"actor": "you",
+				"evidence": "docs",
+				"sourceIds": [1]
+			},
+			{
+				"title": "Install to workspace",
+				"detail": "Test locally using slack run and install directly to your own workspace or sandbox environment via workspace installation.",
+				"actor": "you",
+				"evidence": "docs",
+				"sourceIds": [1, 2]
+			}
+		],
+		"ifBlocked": [],
+		"unknowns": [
+			"Paid plan, business/identity verification, partner program, or org admin requirements",
+			"Logo, privacy policy, homepage, and domain verification requirements",
+			"Exact review triggers and review requirements (security assessment, demo video, test account, legal docs)",
+			"Stated review times and common rejection reasons with formal appeal/support pathways"
+		],
+		"sources": [
+			{
+				"id": 1,
+				"url": "https://docs.slack.dev/authentication/installing-with-oauth/",
+				"title": "Installing via OAuth authorization code flow | Slack Developer Docs",
+				"ok": true
+			},
+			{
+				"id": 2,
+				"url": "https://docs.slack.dev/",
+				"title": "Build an app with a coding agent | Slack Developer Docs",
+				"ok": true
+			},
+			{
+				"id": 3,
+				"url": "https://docs.slack.dev/reference/scopes/",
+				"title": "Scopes | Slack Developer Docs",
+				"ok": true
+			},
+			{
+				"id": 4,
+				"url": "https://api.slack.com/marketplace?nojsmode=1",
+				"title": "Slack Marketplace: Apps & Integrations | Slack",
+				"ok": true
+			},
+			{
+				"id": 5,
+				"url": "https://slack.com/intl/en-gb/marketplace",
+				"title": "Slack Marketplace: Apps and integrations | Slack",
+				"ok": true
+			},
+			{
+				"id": 6,
+				"url": "https://slack.com/marketplace",
+				"title": "Slack Marketplace: Apps & Integrations | Slack",
+				"ok": true
+			},
+			{
+				"id": 7,
+				"url": "https://slack.com/intl/fr-fr/marketplace",
+				"title": "Slack Marketplace : Applis et intégrations | Slack",
+				"ok": true
+			}
+		],
+		"composio": {
+			"managed": true,
+			"toolkits": ["SLACK", "SLACKBOT"],
+			"source": "https://docs.composio.dev/toolkits/managed-auth",
+			"capturedAt": "2026-12-04"
+		},
+		"meta": {
+			"generatedAt": "2026-12-04T14:58:15.693Z",
+			"model": "gemini-3.5-flash-lite",
+			"verifiedAt": null
+		}
+	}
+}

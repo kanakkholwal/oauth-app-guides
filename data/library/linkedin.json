@@ -1,0 +1,95 @@
+{
+	"slug": "linkedin",
+	"name": "LinkedIn",
+	"input": "LinkedIn",
+	"url": null,
+	"guide": {
+		"app": {
+			"name": "LinkedIn",
+			"developerPortal": null
+		},
+		"verdict": {
+			"difficulty": "moderate",
+			"summary": "LinkedIn OAuth app setup requires configuring an app in the Developer Portal, where certain products and scopes require explicit approval.",
+			"setupTime": "Not stated in docs",
+			"reviewWait": "Not stated in docs",
+			"blockers": [
+				{
+					"text": "Specialized products and partner programs require applying through the Products tab and explicit approval.",
+					"evidence": "docs",
+					"sourceIds": [2]
+				}
+			]
+		},
+		"review": {
+			"required": "depends",
+			"trigger": "applying for specialized products and partner programs",
+			"requirements": []
+		},
+		"steps": [
+			{
+				"title": "Configure redirect URIs",
+				"detail": "Add absolute redirect URIs via HTTPS under the Auth tab, ensuring they contain no parameters or hash symbols.",
+				"actor": "you",
+				"evidence": "docs",
+				"sourceIds": [1]
+			},
+			{
+				"title": "Select scopes",
+				"detail": "Enable self-service open permissions such as openid, profile, email, and w_member_social, or apply for specialized products through the Products tab.",
+				"actor": "you",
+				"evidence": "docs",
+				"sourceIds": [2, 3]
+			},
+			{
+				"title": "Update application settings",
+				"detail": "Change the application name and logo under My apps > Settings, and retrieve your unique Client ID and Client Secret under the Auth tab.",
+				"actor": "you",
+				"evidence": "docs",
+				"sourceIds": [2]
+			}
+		],
+		"ifBlocked": [],
+		"unknowns": [
+			"What is the specific URL for creating an app or client?",
+			"What are the account prerequisites such as paid plan, business/identity verification, partner program, or org admin requirements?",
+			"What are the rules for privacy policy and domain verification?",
+			"What are the exact review triggers such as specific user counts or public distribution metrics?",
+			"What are the security assessments, demo videos, test accounts, legal documents, and stated review times?",
+			"What are the specific details regarding dev mode limits or internal-only use restrictions before approval?",
+			"Can the app be created programmatically via API, CLI, or manifest?",
+			"What are the common rejection reasons, appeal procedures, or alternative routes if blocked?"
+		],
+		"sources": [
+			{
+				"id": 1,
+				"url": "https://learn.microsoft.com/en-us/linkedin/shared/authentication/authorization-code-flow",
+				"title": "LinkedIn 3-Legged OAuth Flow - LinkedIn | Microsoft Learn",
+				"ok": true
+			},
+			{
+				"id": 2,
+				"url": "https://learn.microsoft.com/en-us/linkedin/shared/authentication/getting-access",
+				"title": "Getting Access to LinkedIn APIs - LinkedIn | Microsoft Learn",
+				"ok": true
+			},
+			{
+				"id": 3,
+				"url": "https://learn.microsoft.com/en-us/linkedin/consumer/integrations/self-serve/sign-in-with-linkedin-v2",
+				"title": "Sign In with LinkedIn using OpenID Connect - LinkedIn | Microsoft Learn",
+				"ok": true
+			}
+		],
+		"composio": {
+			"managed": true,
+			"toolkits": ["LINKEDIN"],
+			"source": "https://docs.composio.dev/toolkits/managed-auth",
+			"capturedAt": "2026-12-04"
+		},
+		"meta": {
+			"generatedAt": "2026-12-04T15:01:11.457Z",
+			"model": "gemini-3.5-flash-lite",
+			"verifiedAt": null
+		}
+	}
+}

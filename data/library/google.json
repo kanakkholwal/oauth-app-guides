@@ -1,0 +1,167 @@
+{
+	"slug": "google",
+	"name": "Google",
+	"input": "Google",
+	"url": null,
+	"guide": {
+		"app": {
+			"name": "Google",
+			"developerPortal": "https://developers.google.com/identity/protocols/oauth2"
+		},
+		"verdict": {
+			"difficulty": "moderate",
+			"summary": "Google OAuth app creation is straightforward for testing, but public distribution with sensitive scopes requires consent screen configuration, domain verification, and Google review.",
+			"setupTime": "Not stated in docs",
+			"reviewWait": "Not stated in docs",
+			"blockers": [
+				{
+					"text": "Unverified apps displaying the unverified app warning screen are capped at a total quota limit of 100 new users.",
+					"evidence": "docs",
+					"sourceIds": [3]
+				},
+				{
+					"text": "Using sensitive or restricted OAuth scopes requires a review and verification process for public applications.",
+					"evidence": "docs",
+					"sourceIds": [3, 4]
+				}
+			]
+		},
+		"review": {
+			"required": "yes",
+			"trigger": "sensitive or restricted OAuth scopes that access user data for a public application",
+			"requirements": [
+				{
+					"text": "Privacy policy URL",
+					"evidence": "docs",
+					"sourceIds": [3, 4]
+				},
+				{
+					"text": "Website ownership verification via Search Console",
+					"evidence": "docs",
+					"sourceIds": [3, 4]
+				},
+				{
+					"text": "Accurate scopes matching code implementation",
+					"evidence": "docs",
+					"sourceIds": [3, 4]
+				},
+				{
+					"text": "Demo video, test accounts, or compliance documentation depending on the sensitive or restricted scope type requested",
+					"evidence": "docs",
+					"sourceIds": [3, 4]
+				}
+			]
+		},
+		"steps": [
+			{
+				"title": "Configure OAuth Consent Screen",
+				"detail": "Go to the Google Cloud Console, select or create a project, and configure the OAuth consent screen with app name, user support email, developer contact information, privacy policy URL, and optional homepage and terms of service links.",
+				"actor": "you",
+				"evidence": "docs",
+				"sourceIds": [3, 4]
+			},
+			{
+				"title": "Verify Domain",
+				"detail": "If your app is public and uses certain scopes, verify website ownership through Google Search Console using an account that is a Project Owner or Editor.",
+				"actor": "you",
+				"evidence": "docs",
+				"sourceIds": [3, 4]
+			},
+			{
+				"title": "Select Scopes",
+				"detail": "Add the appropriate API authorization scopes your application needs.",
+				"actor": "you",
+				"evidence": "docs",
+				"sourceIds": [2, 4]
+			},
+			{
+				"title": "Create Credentials",
+				"detail": "Go to the APIs & Services > Credentials page, click Create Client, and choose your application type.",
+				"actor": "you",
+				"evidence": "docs",
+				"sourceIds": [1, 4]
+			},
+			{
+				"title": "Specify Redirect URIs",
+				"detail": "Specify authorized redirect URIs ensuring they exactly match the URI sent by your application code. For testing, local URIs such as http://localhost:8080 are allowed.",
+				"actor": "you",
+				"evidence": "docs",
+				"sourceIds": [4]
+			},
+			{
+				"title": "Save Client ID and Secret",
+				"detail": "Copy your Client ID directly from the console and copy or download the Client Secret immediately.",
+				"actor": "you",
+				"evidence": "docs",
+				"sourceIds": [4]
+			}
+		],
+		"ifBlocked": [
+			{
+				"when": "App hits the 100-user cap or is unverified",
+				"action": "Submit or update verification request via the Google Cloud Console OAuth consent screen page, respond to compliance prompts, or contact support through Cloud Console Help channels.",
+				"evidence": "docs",
+				"sourceIds": [3]
+			}
+		],
+		"unknowns": [
+			"Can the app be created programmatically (API, CLI, manifest)?",
+			"What are the exact stated review turnaround time windows?"
+		],
+		"sources": [
+			{
+				"id": 1,
+				"url": "https://developers.google.com/identity/protocols/oauth2",
+				"title": "Using OAuth 2.0 to Access Google APIs &nbsp;|&nbsp; Authorization &nbsp;|&nbsp; Google for Developers",
+				"ok": true
+			},
+			{
+				"id": 2,
+				"url": "https://developers.google.com/identity/protocols/oauth2/scopes",
+				"title": "OAuth 2.0 Scopes for Google APIs &nbsp;|&nbsp; Google for Developers",
+				"ok": true
+			},
+			{
+				"id": 3,
+				"url": "https://support.google.com/cloud/answer/7454865?hl=en",
+				"title": "Unverified apps - Google Cloud Platform Console Help",
+				"ok": true
+			},
+			{
+				"id": 4,
+				"url": "https://developers.google.com/identity/protocols/oauth2/web-server",
+				"title": "Using OAuth 2.0 for Web Server Applications &nbsp;|&nbsp; Authorization &nbsp;|&nbsp; Google for Developers",
+				"ok": true
+			}
+		],
+		"composio": {
+			"managed": true,
+			"toolkits": [
+				"GOOGLEADS",
+				"GOOGLE_ADSENSE",
+				"GOOGLE_ANALYTICS",
+				"GOOGLEBIGQUERY",
+				"GOOGLE_BUSINESS_PROFILE",
+				"GOOGLECALENDAR",
+				"GOOGLE_CLASSROOM",
+				"GOOGLEDOCS",
+				"GOOGLEDRIVE",
+				"GOOGLE_MAPS",
+				"GOOGLEMEET",
+				"GOOGLEPHOTOS",
+				"GOOGLE_SEARCH_CONSOLE",
+				"GOOGLESHEETS",
+				"GOOGLESLIDES",
+				"GOOGLESUPER",
+				"GOOGLETASKS"
+			],
+			"source": "https://docs.composio.dev/toolkits/managed-auth",
+			"capturedAt": "2026-12-04"
+		},
+		"meta": {
+			"generatedAt": "2026-12-04T15:10:53.866Z",
+			"model": "gemini-3.5-flash-lite",
+			"verifiedAt": null
+		}
+	}
+}

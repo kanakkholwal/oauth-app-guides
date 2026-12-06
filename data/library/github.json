@@ -1,0 +1,84 @@
+{
+	"slug": "github",
+	"name": "GitHub",
+	"input": "GitHub",
+	"url": null,
+	"guide": {
+		"app": {
+			"name": "GitHub",
+			"developerPortal": "https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/creating-an-oauth-app"
+		},
+		"verdict": {
+			"difficulty": "minutes",
+			"summary": "Standard OAuth apps on GitHub can be created instantly via the browser without review.",
+			"setupTime": "Not stated in docs",
+			"reviewWait": "None",
+			"blockers": []
+		},
+		"review": {
+			"required": "no",
+			"trigger": "Not stated in docs",
+			"requirements": []
+		},
+		"steps": [
+			{
+				"title": "Navigate to Developer settings",
+				"detail": "Go to your GitHub account Settings, then Developer settings, then OAuth apps, and click New OAuth App.",
+				"actor": "you",
+				"evidence": "docs",
+				"sourceIds": [1]
+			},
+			{
+				"title": "Fill out application details",
+				"detail": "Enter Application name, Homepage URL, optional Application description, and Authorization callback URL (up to 10 URLs).",
+				"actor": "you",
+				"evidence": "docs",
+				"sourceIds": [1]
+			},
+			{
+				"title": "Register application",
+				"detail": "Click Register application to finish creation and obtain your Client ID and Client Secret.",
+				"actor": "you",
+				"evidence": "docs",
+				"sourceIds": [1]
+			}
+		],
+		"ifBlocked": [],
+		"unknowns": [
+			"Specific requirements for logo, privacy policy URL field, or domain verification during standard OAuth app registration",
+			"Security assessments, demo videos, test accounts, legal documents, or stated review times",
+			"Programmatic creation methods for OAuth apps via API, CLI, or manifest"
+		],
+		"sources": [
+			{
+				"id": 1,
+				"url": "https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/creating-an-oauth-app",
+				"title": "Creating an OAuth app - GitHub Docs",
+				"ok": true
+			},
+			{
+				"id": 2,
+				"url": "https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/scopes-for-oauth-apps",
+				"title": "Scopes for OAuth apps - GitHub Docs",
+				"ok": true
+			},
+			{
+				"id": 3,
+				"url": "https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/authorizing-oauth-apps",
+				"title": "Authorizing OAuth apps - GitHub Docs",
+				"ok": true
+			}
+		],
+		"composio": {
+			"managed": true,
+			"toolkits": ["GITHUB"],
+			"source": "https://docs.composio.dev/toolkits/managed-auth",
+			"capturedAt": "2026-12-04"
+		},
+		"meta": {
+			"generatedAt": "2026-12-04T14:56:23.715Z",
+			"model": "gemini-3.5-flash-lite",
+			"verifiedAt": null
+		}
+	}
+}

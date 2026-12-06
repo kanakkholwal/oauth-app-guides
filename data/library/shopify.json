@@ -1,0 +1,166 @@
+{
+	"slug": "shopify",
+	"name": "Shopify",
+	"input": "Shopify",
+	"url": null,
+	"guide": {
+		"app": {
+			"name": "Shopify",
+			"developerPortal": "https://shopify.dev/docs/apps/launch/distribution/select-distribution-method"
+		},
+		"verdict": {
+			"difficulty": "moderate",
+			"summary": "Shopify apps can be scaffolded via CLI and tested on development stores, but public distribution and restricted scopes trigger review requirements.",
+			"setupTime": "Not stated in docs",
+			"reviewWait": "Not stated in docs",
+			"blockers": [
+				{
+					"text": "Restricted or approval-required access scopes require prior approval and review.",
+					"evidence": "docs",
+					"sourceIds": [2, 4, 6]
+				},
+				{
+					"text": "Public distribution requires registering for the Shopify App Store, joining the Shopify Partners Program, and passing an app review.",
+					"evidence": "docs",
+					"sourceIds": [3, 7]
+				}
+			]
+		},
+		"review": {
+			"required": "yes",
+			"trigger": "public distribution and certain restricted or approval-required access scopes",
+			"requirements": [
+				{
+					"text": "Clear instructions and a complete screencast showing setup and functionality",
+					"evidence": "docs",
+					"sourceIds": [7]
+				},
+				{
+					"text": "Valid test credentials granting full access if integrating with third-party platforms",
+					"evidence": "docs",
+					"sourceIds": [7]
+				},
+				{
+					"text": "A privacy policy",
+					"evidence": "docs",
+					"sourceIds": [7]
+				},
+				{
+					"text": "A demo store URL",
+					"evidence": "docs",
+					"sourceIds": [7]
+				}
+			]
+		},
+		"steps": [
+			{
+				"title": "Scaffold and configure app",
+				"detail": "Scaffold and manage apps using the Shopify CLI and configuration files, declaring scopes in the access_scopes section or the Dev Dashboard.",
+				"actor": "agent",
+				"evidence": "docs",
+				"sourceIds": [1, 2, 6]
+			},
+			{
+				"title": "Set redirect URIs",
+				"detail": "Set allowed redirection URLs in the app version via the Dev Dashboard or specify them in the auth section of shopify.app.toml.",
+				"actor": "agent",
+				"evidence": "docs",
+				"sourceIds": [1]
+			},
+			{
+				"title": "Select distribution method",
+				"detail": "Select distribution methods and manage app versions using the Dev Dashboard.",
+				"actor": "you",
+				"evidence": "docs",
+				"sourceIds": [3, 9]
+			},
+			{
+				"title": "Obtain client credentials",
+				"detail": "Obtain Client ID and create Client secret from the Dev Dashboard.",
+				"actor": "you",
+				"evidence": "docs",
+				"sourceIds": [1]
+			}
+		],
+		"ifBlocked": [
+			{
+				"when": "App gets rejected due to app quality, security risks, missing privacy policies, or non-functional test accounts",
+				"action": "Contact Shopify Support or submit appeals and exemption requests using the designated forms referenced in the documentation.",
+				"evidence": "docs",
+				"sourceIds": [7, 8]
+			}
+		],
+		"unknowns": [
+			"Specific rules for business or identity verification and organization admin requirements beyond partner/dev account setup in the provided pages.",
+			"Explicit details on homepage domain verification steps in the text.",
+			"Exact review turnaround times."
+		],
+		"sources": [
+			{
+				"id": 1,
+				"url": "https://shopify.dev/docs/apps/build/authentication-authorization/authenticate-standalone-apps?lang=node",
+				"title": "Authenticate a standalone or API-only app",
+				"ok": true
+			},
+			{
+				"id": 2,
+				"url": "https://shopify.dev/docs/api/usage/access-scopes",
+				"title": "Shopify API access scopes",
+				"ok": true
+			},
+			{
+				"id": 3,
+				"url": "https://shopify.dev/docs/apps/launch/distribution",
+				"title": "About app distribution",
+				"ok": true
+			},
+			{
+				"id": 4,
+				"url": "https://shopify.dev/docs/apps/build/stores/feature-previews",
+				"title": "Feature previews",
+				"ok": true
+			},
+			{
+				"id": 5,
+				"url": "https://shopify.dev/docs/api/partner/latest",
+				"title": "Partner API reference",
+				"ok": true
+			},
+			{
+				"id": 6,
+				"url": "https://shopify.dev/docs/api/admin-rest/usage/access-scopes",
+				"title": "Access scopes for the REST Admin API",
+				"ok": true
+			},
+			{
+				"id": 7,
+				"url": "https://shopify.dev/docs/apps/launch/app-store-review",
+				"title": "About the Shopify App Store",
+				"ok": true
+			},
+			{
+				"id": 8,
+				"url": "https://shopify.dev/docs/apps/launch/shopify-app-store/best-practices",
+				"title": "Best practices for apps in the Shopify App Store",
+				"ok": true
+			},
+			{
+				"id": 9,
+				"url": "https://shopify.dev/docs/apps/launch/distribution/select-distribution-method",
+				"title": "Select a distribution method",
+				"ok": true
+			}
+		],
+		"composio": {
+			"managed": false,
+			"toolkits": [],
+			"source": "https://docs.composio.dev/toolkits/managed-auth",
+			"capturedAt": "2026-12-04"
+		},
+		"meta": {
+			"generatedAt": "2026-12-04T15:09:37.651Z",
+			"model": "gemini-3.5-flash-lite",
+			"verifiedAt": null
+		}
+	}
+}
