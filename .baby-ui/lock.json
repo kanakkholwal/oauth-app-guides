@@ -1,0 +1,179 @@
+{
+	"version": 1,
+	"items": {
+		"https://baby-ui.pages.dev/r/alert.json": {
+			"name": "alert",
+			"type": "registry:ui",
+			"framework": "react",
+			"installedAt": "2026-12-04T13:18:59.335Z",
+			"itemHash": "e05238b329c460e9b0a902f5d1ef07e295f4d0c0381620cad161b1ca98bf47b4",
+			"files": {
+				"components/ui/alert/alert.tsx": "f2942ff23b621fc7ce43862f554c2ec7619097985bd851fc21979980e44b204b",
+				"components/ui/alert/index.ts": "936e275a1bc7b51c7ccc6f32eb5b004d30f226477534f3b1f41719f26749a5b7",
+				"components/ui/alert/variants.ts": "6619459d0582bd0822cfe397372b6eeee24c45b2d0dda9036e55eac058804c7d"
+			},
+			"dependencies": ["clsx", "tailwind-merge", "tailwind-variants"],
+			"registryDependencies": ["https://baby-ui.pages.dev/r/tokens.json"]
+		},
+		"https://baby-ui.pages.dev/r/badge.json": {
+			"name": "badge",
+			"type": "registry:ui",
+			"framework": "react",
+			"installedAt": "2026-12-04T13:18:59.335Z",
+			"itemHash": "a68c141426a039bcd822ba41c8b3a738937796ca5f0719ba27665a89c2cf1a74",
+			"files": {
+				"components/ui/badge/badge.tsx": "014d2deb0926fc6d03df7a353c8bbd60c0d796458b1d6c148a4f861188311d1a",
+				"components/ui/badge/index.ts": "e6a4fbf4ac4bd2198e8a3c06e2a6156b1960fba024e29c57fe1626774fd424f3",
+				"components/ui/badge/variants.ts": "bd3a1fd45b425c7f27401b62df03d5968944111139a9eb5b6c0058611f498a68"
+			},
+			"dependencies": ["clsx", "tailwind-merge", "tailwind-variants"],
+			"registryDependencies": ["https://baby-ui.pages.dev/r/tokens.json"]
+		},
+		"https://baby-ui.pages.dev/r/button.json": {
+			"name": "button",
+			"type": "registry:ui",
+			"framework": "react",
+			"installedAt": "2026-12-04T13:18:59.333Z",
+			"itemHash": "8f9cc1311a1193c170d802054825ab6fa284e88dc7917f67fc67c045d2f4f843",
+			"files": {
+				"components/ui/button/button.tsx": "a3f8dfa3dd45ccf138a78bf52cb47dc98f2dc2bd714dee01a4e9134e7fa46129",
+				"components/ui/button/index.ts": "540ced40fc618e97d8f08557d80b09933d752fbebb1dfa4a2599e4e0ad403a08",
+				"components/ui/button/variants.ts": "b99dfe366bfdc823ca28fbdedd19c1ff7605ec5e590107c56fcaf299fea4be9e"
+			},
+			"dependencies": ["clsx", "tailwind-merge", "tailwind-variants"],
+			"registryDependencies": ["https://baby-ui.pages.dev/r/tokens.json"]
+		},
+		"https://baby-ui.pages.dev/r/card.json": {
+			"name": "card",
+			"type": "registry:ui",
+			"framework": "react",
+			"installedAt": "2026-12-04T13:18:59.335Z",
+			"itemHash": "d9ab114e0c751304269bd4abc97118ecd231f625eb3b50711682e23f7fed3989",
+			"files": {
+				"components/ui/card/card.tsx": "9812c5b0561c99388c8f963dbfc76066e0eb5cb0b3c84377d90ae679d9cfe85c",
+				"components/ui/card/index.ts": "d57f452d95810ad340fecb88cd368df2ad3ea785dca7508a290fbc6a37a3e08a",
+				"components/ui/card/variants.ts": "0a347dd5632c02b4819abcb0f92d153b10ff9ae9ab06fcda3f25848c1e14df6a"
+			},
+			"dependencies": ["clsx", "tailwind-merge", "tailwind-variants"],
+			"registryDependencies": ["https://baby-ui.pages.dev/r/tokens.json"]
+		},
+		"https://baby-ui.pages.dev/r/copy-button.json": {
+			"name": "copy-button",
+			"type": "registry:ui",
+			"framework": "react",
+			"installedAt": "2026-12-04T13:18:59.335Z",
+			"itemHash": "efed56bd9b895dc260f2885a662cad9e504b06b949a56626f24305819bb6795e",
+			"files": {
+				"components/ui/copy-button/copy-button.tsx": "8f277166994143f288c0f21f33cf1b39ec343afe8cba0296b61788c9fa3f23c1",
+				"components/ui/copy-button/index.ts": "cdb6ff0791f1b5565ecd8b2fc4f77be9cf73076e07fbffe54360736ce8b3d10f"
+			},
+			"dependencies": ["clsx", "tailwind-merge"],
+			"registryDependencies": ["https://baby-ui.pages.dev/r/tokens.json"]
+		},
+		"https://baby-ui.pages.dev/r/empty.json": {
+			"name": "empty",
+			"type": "registry:ui",
+			"framework": "react",
+			"installedAt": "2026-12-04T13:18:59.337Z",
+			"itemHash": "7e8539e41429d9dba14dd532c6c373052bd35696035b23ee011ff8af34fbf690",
+			"files": {
+				"components/ui/empty/art.ts": "837797f27d1b749eac9c744d24d0ec3896c14c5dc2f811678a5b9564413d224a",
+				"components/ui/empty/empty-illustration.tsx": "0f1020080773c43fc8c66a5b21f249b7d81484699d09a30d1dd58f7b50b8b49c",
+				"components/ui/empty/empty.tsx": "3e44bb0fb12cb7748ed186d65c2a8d208c03c3727eda245f58c2ce92dba98a3a",
+				"components/ui/empty/illustration.ts": "7aab623bd8c972b9498eddc737c24b9c9d78de5a897761da23f9cdcbcb9b409d",
+				"components/ui/empty/index.ts": "43d7695f58e701acb68c16f5b84fe13f10ab61aa9e772ba86337793feb7affe7",
+				"components/ui/empty/variants.ts": "297343f586740bb4a070dfb47c735858552d6a9ea0c9fa8b3ecddd8360863d3c",
+				"lib/cn.ts": "0fca478853f3fc4310e40ebff727a53da7ec677938f4e3e0d5ecaa62e936a199"
+			},
+			"dependencies": ["clsx", "tailwind-merge", "tailwind-variants"],
+			"registryDependencies": ["https://baby-ui.pages.dev/r/tokens.json"]
+		},
+		"https://baby-ui.pages.dev/r/input.json": {
+			"name": "input",
+			"type": "registry:ui",
+			"framework": "react",
+			"installedAt": "2026-12-04T13:18:59.334Z",
+			"itemHash": "87bdd52eda775eb95595a17f52bf10565cd4ada018b4847d363182a5c2c3eeb8",
+			"files": {
+				"components/ui/input/index.ts": "7856195014fe1d39433562b2216fed2ab9682b32ce13d52208b5491860eb17df",
+				"components/ui/input/input.tsx": "1f1ce2f11ff7ded6959d81ec42965c02f76789a7f23335736e4742b45350fd70",
+				"components/ui/input/variants.ts": "0f2fdfb17c1cb77bb0f90d13303cc0592755fe9bd7ec555110a781712a11685b",
+				"lib/control.ts": "111ade82dcb26626ada84f67e0f3f092a1577708edde93cc2f2ac72237f83ea1"
+			},
+			"dependencies": ["clsx", "tailwind-merge", "tailwind-variants"],
+			"registryDependencies": ["https://baby-ui.pages.dev/r/tokens.json"]
+		},
+		"https://baby-ui.pages.dev/r/spinner.json": {
+			"name": "spinner",
+			"type": "registry:ui",
+			"framework": "react",
+			"installedAt": "2026-12-04T13:18:59.336Z",
+			"itemHash": "94af62f1c05cb014b33fb630d05d734527b93b60d98b9539e679fc03a339fbf3",
+			"files": {
+				"components/ui/spinner/index.ts": "878e7841f891fcc9c05e185296bbc5358910e331dfa6a00516179fa85f783838",
+				"components/ui/spinner/spinner.tsx": "e73099ad542021bed4dfdb2a5d7268ea5d7d2e1f272511136bc31f26122246db",
+				"components/ui/spinner/variants.ts": "bf1d45f88e1a6c45f6da0b27435ce10ff0be0f83adfb641b32cb679160590e07"
+			},
+			"dependencies": ["clsx", "tailwind-merge", "tailwind-variants"],
+			"registryDependencies": ["https://baby-ui.pages.dev/r/tokens.json"]
+		},
+		"https://baby-ui.pages.dev/r/table.json": {
+			"name": "table",
+			"type": "registry:ui",
+			"framework": "react",
+			"installedAt": "2026-12-04T13:18:59.336Z",
+			"itemHash": "54db3e4bec03855786d601f0dd886be3eeaf30e6ca9104f2a04647a35786777e",
+			"files": {
+				"components/ui/table/index.ts": "933c335c76f857235553b464aa9adea94bead8d7c96906252b656648c26ac43c",
+				"components/ui/table/table.tsx": "e9cc3b7c0dadab456ab55d59c5ee1b03bedae0a16306174177c16d43fed0411f",
+				"components/ui/table/variants.ts": "ed115dc65d109ab0ac7eab4e785cc21ebcd3cf02b890a9cecd183c17bd861d43"
+			},
+			"dependencies": ["clsx", "tailwind-merge", "tailwind-variants"],
+			"registryDependencies": ["https://baby-ui.pages.dev/r/tokens.json"]
+		},
+		"https://baby-ui.pages.dev/r/theme.json": {
+			"name": "theme",
+			"type": "registry:theme",
+			"framework": "react",
+			"installedAt": "2026-12-04T13:18:48.949Z",
+			"itemHash": "c234fcc0e6655f9d2677163efbea75b8540a3ef9b7ba0a41b3348e2d75a41dcc",
+			"files": {},
+			"dependencies": [],
+			"registryDependencies": [
+				"https://baby-ui.pages.dev/r/tokens.json",
+				"https://baby-ui.pages.dev/r/tokens-charts.json",
+				"https://baby-ui.pages.dev/r/tokens-effects.json"
+			]
+		},
+		"https://baby-ui.pages.dev/r/tokens-charts.json": {
+			"name": "tokens-charts",
+			"type": "registry:style",
+			"framework": "react",
+			"installedAt": "2026-12-04T13:18:48.948Z",
+			"itemHash": "e6ad00317aeaf9c9b29335ccac4034d778bd423e5c31b6d2ff4b7f2340e4eb19",
+			"files": {},
+			"dependencies": [],
+			"registryDependencies": ["https://baby-ui.pages.dev/r/tokens.json"]
+		},
+		"https://baby-ui.pages.dev/r/tokens-effects.json": {
+			"name": "tokens-effects",
+			"type": "registry:style",
+			"framework": "react",
+			"installedAt": "2026-12-04T13:18:48.948Z",
+			"itemHash": "6f8cda99c9e8df2291b6f8b02ff8b92e9e75af8f635a98058d529949c2ab8de7",
+			"files": {},
+			"dependencies": [],
+			"registryDependencies": ["https://baby-ui.pages.dev/r/tokens.json"]
+		},
+		"https://baby-ui.pages.dev/r/tokens.json": {
+			"name": "tokens",
+			"type": "registry:style",
+			"framework": "react",
+			"installedAt": "2026-12-04T13:18:48.947Z",
+			"itemHash": "6e9304c18d51c465edc03591cd72a5403de8af94f7836660ecfb371443c0a764",
+			"files": {},
+			"dependencies": [],
+			"registryDependencies": []
+		}
+	}
+}

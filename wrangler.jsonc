@@ -1,0 +1,34 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "oauth-app-guides",
+	"compatibility_date": "2026-12-01",
+	"compatibility_flags": ["nodejs_compat"],
+	"main": "./workers/app.ts",
+	"vars": {
+		"GEMINI_MODELS": "gemini-3.6-flash,gemini-3.5-flash-lite"
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "oauth-app-guides",
+			"database_id": "eb45b3ad-9cdf-4900-9b9a-77f12134e9c8",
+			"migrations_dir": "migrations"
+		}
+	],
+	"workflows": [
+		{
+			"name": "generate-guide",
+			"binding": "GENERATE_GUIDE",
+			"class_name": "GenerateGuide"
+		}
+	],
+	"ratelimits": [
+		{
+			"name": "GENERATE_LIMITER",
+			"namespace_id": "1001",
+			"simple": { "limit": 5, "period": 60 }
+		}
+	],
+	"observability": { "enabled": true },
+	"upload_source_maps": true
+}
